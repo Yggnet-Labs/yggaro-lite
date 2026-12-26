@@ -1,0 +1,45 @@
+{
+  "status": "BOUND",
+  "source": "78813c0f8b44789f7a066be9f4f781ef811aa08e",
+  "version": "1.0.8",
+  "tag_object": "f7fbe28f91b451616a4d0de92bf7e01f73441d98",
+  "manifest_sha256": "8d9849ce744927fcf767214b391a9fdf648c69ef2d4e1912847b6df8e96480af",
+  "reader_verdict_sha256": "c1064e6b9471391293725b12ca3f8417f8070d18a3b1c13b7297e5d5793206b9",
+  "assets": [
+    {
+      "file": "LICENSE",
+      "sha256": "5f928c68872b3d6d7a0f500747f2dd4efd21ef8e6cf514644e86eba72c54a7d0",
+      "bytes": 3750
+    },
+    {
+      "file": "NOTICE",
+      "sha256": "3b6132d6d6bc418ced1d8512c54e5023b3427aec07ceebd592cb638ed3508261",
+      "bytes": 657
+    },
+    {
+      "file": "PROVENANCE.json",
+      "sha256": "12695b1985e6e5c4504c29c836b7eddbae13a6298c84039b8ac256cbc59a6c4f",
+      "bytes": 197
+    },
+    {
+      "file": "SBOM.cdx.json",
+      "sha256": "a49bbe6d8d9e3bff09feacaa1b547f59b269dd11b20af719e45ae526f38a804a",
+      "bytes": 29515
+    },
+    {
+      "file": "THIRD-PARTY-NOTICES.md",
+      "sha256": "3405124a00017ca92c19228bdb5c04f940f6b0d12d5624256036be0a2b0aa9f4",
+      "bytes": 201572
+    },
+    {
+      "file": "VERSION.txt",
+      "sha256": "84cf0b03efd08e5a085664883ab59fb04658b366692a5fb3fd95ad7b54fba41a",
+      "bytes": 275
+    },
+    {
+      "file": "yggaro-server-linux-amd64",
+      "sha256": "a551c7ba151c9aeef2e51b70dfea87f33b5ccbc62cdb3441048fde6796913844",
+      "bytes": 52187298
+    }
+  ]
+}
