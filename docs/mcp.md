@@ -41,4 +41,4 @@ You can also revoke a mandate in **Administration → Permissions → Active acc
 
 **What holds after the mandate is revoked.** The client can no longer renew access and requests with a still-valid access token are rejected. Verified by a test against the 1.0.5 source (renewal after mandate revocation fails; the row disappears from the overview) and by reading the access-token verification code; not verified on a running instance.
 
-**Status in versions 1.0.7 and 1.0.8:** not fixed; the workaround above still applies.
+**Status in versions 1.0.7 to 1.0.9:** not fixed; the workaround above still applies.

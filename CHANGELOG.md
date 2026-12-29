@@ -1,5 +1,15 @@
 # Changelog — Yggaro Lite
 
+## [1.0.9]
+
+**Bezpečnostní oprava / Security fix.** Zablokování nebo smazání účtu hned a trvale zruší jeho přihlášení, přístupy AI asistentů, párování a dřív vydané odkazy na soubory. Do verze 1.0.8 včetně je odblokování obnovilo. Blocking or deleting an account now immediately and permanently revokes its sign-ins, AI assistant access, pairing and previously issued file links. Up to and including 1.0.8, unblocking brought them back.
+
+**Po aktualizaci / After updating.** Lidem, které jste dřív zablokovali a zase odblokovali, zrušíte přístup tím, že je znovu zablokujete a odblokujete. To remove the access of people you blocked and unblocked before, block and unblock them again.
+
+**Deník zakázky / Order journal.** Uložený zápis změní nebo smaže jen projektový vedoucí zakázky nebo administrátor; autora a čas nového zápisu určuje server. A saved journal entry can be changed or deleted only by the order's project lead or an administrator; the server sets the author and time of a new entry.
+
+[Poznámky k vydání česky](docs/releases/1.0.9.cs.md) · [Release notes in English](docs/releases/1.0.9.en.md)
+
 ## [1.0.8]
 
 **Bezpečnostní oprava / Security fix.** Pozorovatelé a účty bez platné aplikační role mají sdílená data jen ke čtení. Doporučujeme aktualizovat na 1.0.8. Observers and accounts without a valid application role have read-only access to shared data. We recommend updating to 1.0.8.

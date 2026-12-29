@@ -8,7 +8,7 @@ Schedule downtime and suspend access for users and integrations that can write d
 
 ## 1. Verify the release and the current installation
 
-Follow sections 1 through 3 of the [1.0.8 installation guide](install.md). They verify the entire public release, check all ten kit files including `ASSETS.json`, and prepare `build-a/`. Then return to this page. Run the commands below in Bash from the same working directory. Supply the actual HTTPS `/healthz` URL and the expected value of `/etc/machine-id` from your server records.
+Follow sections 1 through 3 of the [1.0.8 installation guide](install-108.md). They verify the entire public release, check all ten kit files including `ASSETS.json`, and prepare `build-a/`. Then return to this page. Run the commands below in Bash from the same working directory. Supply the actual HTTPS `/healthz` URL and the expected value of `/etc/machine-id` from your server records.
 
 ```bash
 export HEALTH_URL='https://lite.example.com/healthz'

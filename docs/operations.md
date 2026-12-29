@@ -19,7 +19,7 @@ sudo journalctl -u yggaro-server --since today
 |---|---|
 | Continuously | `/healthz` from your monitoring; disk space on the data volume |
 | Daily | backup runs, and it produced a file of a plausible size |
-| Each release | read the notes, back up, upgrade, smoke-test — [upgrade](upgrade-108.md) |
+| Each release | read the notes, back up, upgrade, smoke-test — [upgrade](upgrade-109.md) |
 | Quarterly | a real restore drill into a scratch directory — [back up and restore](backup-restore.md) |
 | Quarterly | review who has an account, who is an administrator, and which MCP clients are still authorised |
 
@@ -60,4 +60,4 @@ Secrets belong in the root-only environment file (`/etc/yggaro-server.env`) or y
 
 ## Related
 
-[Configuration](configuration.md) · [Upgrade](upgrade-108.md) · [Troubleshooting](troubleshooting.md) · [Security model](security.md)
+[Configuration](configuration.md) · [Upgrade](upgrade-109.md) · [Troubleshooting](troubleshooting.md) · [Security model](security.md)

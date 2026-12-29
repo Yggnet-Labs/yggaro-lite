@@ -38,7 +38,7 @@ Podporovaný cíl je Ubuntu 24.04 na `linux-amd64`, veřejná doména a porty 80
 
 **Rozjet** — [Instalace](docs/install.cs.md) · [Konfigurace](docs/configuration.md) · [Architektura](docs/architecture.md)
 
-**Provozovat** — [Provoz](docs/operations.md) · [Záloha a obnova](docs/backup-restore.md) · [Aktualizace z 1.0.7](docs/upgrade-108.cs.md) ([z 1.0.3 a 1.0.4 na 1.0.5](docs/upgrade.cs.md)) · [Když něco nejde](docs/troubleshooting.cs.md)
+**Provozovat** — [Provoz](docs/operations.md) · [Záloha a obnova](docs/backup-restore.md) · [Aktualizace z 1.0.8](docs/upgrade-109.cs.md) ([z 1.0.7 na 1.0.8](docs/upgrade-108.cs.md)) ([z 1.0.3 a 1.0.4 na 1.0.5](docs/upgrade.cs.md)) · [Když něco nejde](docs/troubleshooting.cs.md)
 
 **Důvěřovat** — [Bezpečnostní model](docs/security.cs.md) · [Data a soukromí](docs/data-and-privacy.cs.md) · [Ověření vydání](docs/release-verification.md) · [Hlášení zranitelností](SECURITY.md)
 

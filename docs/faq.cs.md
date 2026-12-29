@@ -22,6 +22,6 @@
 
 **Jak velký stroj je potřeba?** Malý: 2 vCPU a 4 GB RAM obslouží běžný tým. Tahle edice roste tak, že každá organizace dostane vlastní instanci, ne tak, že by se jedna clusterovala.
 
-**Co ve verzích 1.0.x zatím není?** Zakázka a projekt jsou v MCP stejná entita: `create_project` ji založí, `list_orders` a `get_order` ji vypíší a přečtou. Dostupné zápisy závisejí na nástroji a mandátu; viz [nástroje a meze](mcp-tools.cs.md). `mcp.dependency.write` zůstává v 1.0.8 rezervovanou schopností bez nástroje; `create_risk(kind=dependency)` vyžaduje `mcp.risk.write`. Mesh a Lite AI jsou samostatné produkty bez data vydání. Vydání 1.0.8 není digitálně podepsané; soubory zkontrolujete proti soupisu kontrolních součtů. Viz [ověření vydání](release-verification.cs.md).
+**Co ve verzích 1.0.x zatím není?** Zakázka a projekt jsou v MCP stejná entita: `create_project` ji založí, `list_orders` a `get_order` ji vypíší a přečtou. Dostupné zápisy závisejí na nástroji a mandátu; viz [nástroje a meze](mcp-tools.cs.md). `mcp.dependency.write` zůstává v 1.0.9 rezervovanou schopností bez nástroje; `create_risk(kind=dependency)` vyžaduje `mcp.risk.write`. Mesh a Lite AI jsou samostatné produkty bez data vydání. Vydání 1.0.9 není digitálně podepsané; soubory zkontrolujete proti soupisu kontrolních součtů. Viz [ověření vydání](release-verification.cs.md).
 
 **Pomoc?** Viz [SUPPORT.md](../SUPPORT.md). Bezpečnostní chyby hlaste soukromě.

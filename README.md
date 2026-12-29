@@ -38,7 +38,7 @@ The supported target is Ubuntu 24.04 on `linux-amd64`, with a public domain and 
 
 **Run it** — [Install](docs/install.md) · [Configuration](docs/configuration.md) · [Architecture](docs/architecture.md)
 
-**Keep it running** — [Operations](docs/operations.md) · [Back up and restore](docs/backup-restore.md) · [Upgrade from 1.0.7](docs/upgrade-108.md) ([from 1.0.3 or 1.0.4 to 1.0.5](docs/upgrade.md)) · [Troubleshooting](docs/troubleshooting.md)
+**Keep it running** — [Operations](docs/operations.md) · [Back up and restore](docs/backup-restore.md) · [Upgrade from 1.0.8](docs/upgrade-109.md) ([from 1.0.7 to 1.0.8](docs/upgrade-108.md)) ([from 1.0.3 or 1.0.4 to 1.0.5](docs/upgrade.md)) · [Troubleshooting](docs/troubleshooting.md)
 
 **Trust it** — [Security model](docs/security.md) · [Data and privacy](docs/data-and-privacy.md) · [Verifying a release](docs/release-verification.md) · [Report a vulnerability](SECURITY.md)
 

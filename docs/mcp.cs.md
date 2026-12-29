@@ -37,4 +37,4 @@ Mandát lze odvolat i v **Administrace → Práva → Aktivní přístupy**: za�
 
 **Co po odvolání mandátu platí.** Klient už nemůže obnovit přístup a požadavky s dosud platným přístupovým tokenem jsou odmítnuty. Ověřeno testem nad zdrojem verze 1.0.5 (obnovení po odvolání mandátu nelze provést, položka zmizí z přehledu) a čtením kódu ověření přístupového tokenu; neověřeno na běžící instanci.
 
-**Stav ve verzích 1.0.7 a 1.0.8:** opravené není, obejití výše platí dál.
+**Stav ve verzích 1.0.7 až 1.0.9:** opravené není, obejití výše platí dál.

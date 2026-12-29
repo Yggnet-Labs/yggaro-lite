@@ -22,6 +22,6 @@
 
 **How big a machine do we need?** A small one: 2 vCPU and 4 GB RAM serves a normal team. This edition scales by giving each organisation its own instance rather than by clustering one.
 
-**What is not in 1.0.x yet?** In MCP, order and project refer to the same entity: `create_project` creates one, while `list_orders` and `get_order` list and read it. Available writes depend on the tool and mandate; see [tools and limits](mcp-tools.md). `mcp.dependency.write` remains reserved without a tool in 1.0.8; `create_risk(kind=dependency)` requires `mcp.risk.write`. Mesh and Lite AI are separate products with no release date. Release 1.0.8 is not digitally signed; you can check the files against the checksum manifest. See [release verification](release-verification.md#verify-the-complete-108-download).
+**What is not in 1.0.x yet?** In MCP, order and project refer to the same entity: `create_project` creates one, while `list_orders` and `get_order` list and read it. Available writes depend on the tool and mandate; see [tools and limits](mcp-tools.md). `mcp.dependency.write` remains reserved without a tool in 1.0.9; `create_risk(kind=dependency)` requires `mcp.risk.write`. Mesh and Lite AI are separate products with no release date. Release 1.0.9 is not digitally signed; you can check the files against the checksum manifest. See [release verification](release-verification.md#verify-the-complete-109-download).
 
 **Help?** See [SUPPORT.md](../SUPPORT.md). Report security issues privately.

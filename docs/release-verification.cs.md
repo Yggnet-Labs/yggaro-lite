@@ -1,8 +1,8 @@
-# Kontrola stažených souborů vydání 1.0.8
+# Kontrola stažených souborů vydání 1.0.9
 
 [Full guide in English](release-verification.md)
 
-Do prázdné složky stáhněte všech deset souborů [vydání 1.0.8](https://github.com/Yggnet-Labs/yggaro-lite/releases/tag/v1.0.8) se stejnými názvy a ve stejné složce spusťte příkaz pro svůj systém.
+Do prázdné složky stáhněte všech deset souborů [vydání 1.0.9](https://github.com/Yggnet-Labs/yggaro-lite/releases/tag/v1.0.9) se stejnými názvy a ve stejné složce spusťte příkaz pro svůj systém.
 
 **Linux (GNU Coreutils)**
 
@@ -20,7 +20,7 @@ Mezi devíti výsledky `OK` musí být také binárka `yggaro-server-linux-amd64
 `yggaro-server-linux-amd64.cdx.json`. Při chybě příkazu nebo chybějícím či jiném názvu souboru stáhněte sadu znovu
 a binárku nespouštějte.
 
-Vydání 1.0.8 není digitálně podepsané. Otisky odhalí poškozené nebo neúplné stažení; nedokládají, kdo soubory zveřejnil.
+Vydání 1.0.9 není digitálně podepsané. Otisky odhalí poškozené nebo neúplné stažení; nedokládají, kdo soubory zveřejnil.
 
 Zdrojový kód aplikace v tomto repozitáři zveřejněný není, takže binárku z těchto souborů znovu sestavit a porovnat nemůžete. Spolehnout se můžete na zveřejněný kontrolní součet binárky.
 

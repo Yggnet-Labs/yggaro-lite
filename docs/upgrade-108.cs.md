@@ -8,7 +8,7 @@ Naplánujte odstávku a do dokončení kontroly pozastavte přístup uživatelů
 
 ## 1. Ověřte vydání a výchozí instalaci
 
-Projděte oddíly 1 až 3 [instalačního návodu 1.0.8](install.cs.md). Ověří celou veřejnou sadu, ověří všech deset souborů kitu včetně `ASSETS.json` a připraví `build-a/`. Potom pokračujte tady. Příkazy níže spouštějte v Bash z téže pracovní složky. Doplňte skutečnou HTTPS adresu `/healthz` a očekávanou hodnotu `/etc/machine-id` ze správy vybraného serveru.
+Projděte oddíly 1 až 3 [instalačního návodu 1.0.8](install-108.cs.md). Ověří celou veřejnou sadu, ověří všech deset souborů kitu včetně `ASSETS.json` a připraví `build-a/`. Potom pokračujte tady. Příkazy níže spouštějte v Bash z téže pracovní složky. Doplňte skutečnou HTTPS adresu `/healthz` a očekávanou hodnotu `/etc/machine-id` ze správy vybraného serveru.
 
 ```bash
 export HEALTH_URL='https://lite.example.com/healthz'
